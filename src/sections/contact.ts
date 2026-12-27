@@ -18,9 +18,9 @@ export function contact(c: Contact) {
     catch { status.textContent = 'Copy failed. Select the address and copy it.'; }
   };
   const field = (label: string, el: HTMLElement) => h('label', {}, label, el);
-  const name = h('input', { required: '', autocomplete: 'name' });
-  const email = h('input', { type: 'email', required: '', autocomplete: 'email' });
-  const message = h('textarea', { required: '', rows: '5' });
+  const name = h('input', { required: '', autocomplete: 'name', placeholder: 'John Doe' });
+  const email = h('input', { type: 'email', required: '', autocomplete: 'email', placeholder: 'johndoe@example.com' });
+  const message = h('textarea', { required: '', rows: '5', placeholder: 'Hello Kerbie, I saw your portfolio and would like to talk about...' });
   const form = h('form', { class: 'card' }, h('h3', {}, 'Send a quick message'), field('Your name', name), field('Your email', email), field('Your message', message),
     h('button', { class: 'btn primary', type: 'submit' }, 'Open in email app'),
     h('p', { class: 'muted' }, 'This opens a draft in your email app. Press send there.'));
