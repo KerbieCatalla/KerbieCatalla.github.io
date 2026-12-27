@@ -2,8 +2,20 @@
   "email": "kerbiedavid.catalla24@gmail.com",
   "intro": "Open to software development internships, junior roles, and technopreneurial collaboration.",
   "links": [
-    { "label": "GitHub", "url": "https://github.com/KerbieCatalla" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/kerbie-david-catalla-ab6868332/" },
-    { "label": "Facebook", "url": "https://www.facebook.com/kerbie.catalla.2024" }
+    {
+      "label": "GitHub",
+      "url": "https://github.com/KerbieCatalla",
+      "username": "KerbieCatalla"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kerbie-david-catalla-ab6868332/",
+      "username": "Kerbie David Catalla"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/kerbie.catalla.2024",
+      "username": "Kerbie Catalla"
+    }
   ]
 }
