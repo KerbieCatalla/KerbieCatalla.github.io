@@ -45,7 +45,6 @@ dialog > * + * { margin-top:12px } dialog ul:not(.chips) { padding-left:20px }
 .track { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; border-radius:10px }
 .track img { flex:0 0 100%; width:100%; aspect-ratio:16/9; object-fit:contain; background:var(--bg); scroll-snap-align:start }
 .controls { justify-content:center; margin-top:8px }
-/* Hover only on things that can be clicked, and only with a mouse. */
 @media (hover:none) { .email:active, .social:active, .btn:active { border-color:var(--accent) } }
 .skill-grid { align-items:stretch }
 .card { min-width:0; overflow-wrap:anywhere }

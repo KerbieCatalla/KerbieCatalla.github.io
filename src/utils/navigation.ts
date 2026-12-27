@@ -1,4 +1,3 @@
-/** Shows one section at a time, chosen by the #name in the address. The page scrolls only if that section is long. */
 export function setupViews() {
   const sections = [...document.querySelectorAll<HTMLElement>('main > section')];
   const links = [...document.querySelectorAll<HTMLAnchorElement>('nav ul a')];

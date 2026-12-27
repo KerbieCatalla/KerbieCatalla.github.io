@@ -2,13 +2,11 @@ import { h, asset, heading } from '../dom';
 import type { SkillGroup } from '../types';
 
 export function skills(groups: SkillGroup[], usage: Map<string, number>) {
-  // A mistyped icon name removes the picture instead of showing a broken one.
   const logo = (icon: string) => {
     const img = h('img', { src: asset(`icons/${icon}.svg`), alt: '', class: icon === 'github' ? 'icon light' : 'icon' });
     img.onerror = () => img.remove();
     return img;
   };
-  // Skip entries without a name, then skip categories with nothing left.
   const filled = groups.map(g => ({ ...g, skills: g.skills.filter(s => s?.name) })).filter(g => g.skills.length);
   const chip = (name: string, icon?: string) => {
     const n = usage.get(name);

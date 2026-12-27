@@ -19,7 +19,6 @@ const work = load<Project[]>('projects.json', d => list(d) && d.every(p => p?.na
 const curated = load<SkillGroup[]>('skills.json', d => list(d) && d.every(g => g?.category && list(g.skills)));
 const reach = load<Contact>('contact.json', d => d?.email && list(d.links));
 
-// Each section loads on its own, so one broken file does not blank the whole page.
 async function render(id: string, build: () => Promise<(Node | boolean)[]>) {
   const el = document.getElementById(id)!;
   try { el.replaceChildren(...(await build()).filter((n): n is Node => n instanceof Node)); }

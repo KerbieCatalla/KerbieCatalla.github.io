@@ -1,6 +1,5 @@
 type Child = Node | string | false | undefined;
 
-/** Builds an element. Text is inserted as text, so JSON content can never inject HTML. */
 export function h<K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string, string> = {}, ...children: Child[]): HTMLElementTagNameMap[K] {
   const el = document.createElement(tag);
   for (const [key, value] of Object.entries(attrs)) el.setAttribute(key, value);

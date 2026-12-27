@@ -1,7 +1,6 @@
 import { h, asset, heading, external } from '../dom';
 import type { Contact } from '../types';
 
-// The logo is picked from the link's label, e.g. "GitHub" uses public/icons/github.svg.
 function social(label: string, url: string) {
   const key = label.toLowerCase().trim();
   const link = external(label, url, 'social');
