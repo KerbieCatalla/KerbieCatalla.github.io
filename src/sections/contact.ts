@@ -1,0 +1,36 @@
+import { h, asset, heading, external } from '../dom';
+import type { Contact } from '../types';
+
+// The logo is picked from the link's label, e.g. "GitHub" uses public/icons/github.svg.
+function social(label: string, url: string) {
+  const key = label.toLowerCase().trim();
+  const link = external(label, url, 'social');
+  if (['github', 'linkedin', 'facebook'].includes(key))
+    link.prepend(h('img', { src: asset(`icons/${key}.svg`), alt: '', class: key === 'github' ? 'icon light' : 'icon' }));
+  link.append(h('span', { 'aria-hidden': 'true' }, '›'));
+  return link;
+}
+
+export function contact(c: Contact) {
+  const status = h('p', { role: 'status', class: 'muted' });
+  const copy = h('button', { class: 'btn', type: 'button' }, 'Copy email');
+  copy.onclick = async () => {
+    try { await navigator.clipboard.writeText(c.email); status.textContent = 'Email copied.'; }
+    catch { status.textContent = 'Copy failed. Select the address and copy it.'; }
+  };
+  const field = (label: string, el: HTMLElement) => h('label', {}, label, el);
+  const name = h('input', { required: '', autocomplete: 'name' });
+  const email = h('input', { type: 'email', required: '', autocomplete: 'email' });
+  const message = h('textarea', { required: '', rows: '5' });
+  const form = h('form', { class: 'card' }, h('h3', {}, 'Send a quick message'), field('Your name', name), field('Your email', email), field('Your message', message),
+    h('button', { class: 'btn primary', type: 'submit' }, 'Open in email app'),
+    h('p', { class: 'muted' }, 'This opens a draft in your email app. Press send there.'));
+  form.onsubmit = e => {
+    e.preventDefault();
+    const body = `${message.value}\n\nFrom: ${name.value} (${email.value})`;
+    location.href = `mailto:${c.email}?subject=${encodeURIComponent(`Portfolio message from ${name.value}`)}&body=${encodeURIComponent(body)}`;
+  };
+  return [heading('Let’s Build Together', c.intro), h('div', { class: 'grid' },
+    h('div', { class: 'card stack' }, h('h3', {}, 'My email'), h('p', {}, c.email), copy, status, ...c.links.map(l => social(l.label, l.url))),
+    form)];
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Kerbie David Catalla",
+  "title": "Software Developer",
+  "tagline": "Building practical software solutions with a technopreneurial mindset.",
+  "intro": "I build software, explore new technologies, and turn ideas into practical applications and solutions.",
+  "resume": "",
+  "about": [
+    "I am a 2nd-year BS Information Technology student and aspiring software developer focused on turning everyday operational problems into clean, usable web and desktop applications.",
+    "I care about readable architecture, responsive UI, and shipping working code.",
+    "Beyond coursework, I enjoy exploring Linux workflows, prototyping interfaces in Figma, and building technopreneurial solutions that solve real user needs."
+  ],
+  "education": {
+    "degree": "BS in Information Technology (2nd Year)",
+    "school": "Eastern Visayas State University, Tanauan Campus · Expected 2028"
+  },
+  "focus": [
+    {
+      "title": "Automated & Data-Driven",
+      "text": "Building CI/CD pipelines and analytics tools that replace manual tracking with live insights."
+    },
+    {
+      "title": "Full-Stack & Desktop Capable",
+      "text": "Comfortable across modern TypeScript/Vite web frontends, Python scripts, and OOP desktop apps."
+    },
+    {
+      "title": "Product & HCI Focused",
+      "text": "Designing interfaces around clear visual hierarchy, contrast, and practical usability."
+    }
+  ]
+}

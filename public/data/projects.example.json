@@ -1,0 +1,25 @@
+[
+  {
+    "id": "opportunitylens",
+    "name": "EVSUTC OpportunityLens",
+    "category": "Desktop Application",
+    "status": "Completed",
+    "description": "A campus reporting and analytics system.",
+    "technologies": [
+      "VB.NET",
+      "Python",
+      "MySQL"
+    ],
+    "images": [
+      "images/projects/opportunitylens/cover.png"
+    ],
+    "problem": "",
+    "solution": "",
+    "features": [],
+    "role": "",
+    "links": {
+      "github": "",
+      "demo": ""
+    }
+  }
+]

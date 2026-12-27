@@ -1,0 +1,101 @@
+[
+  {
+    "category": "Languages",
+    "description": "Core programming and scripting",
+    "skills": [
+      {
+        "name": "TypeScript",
+        "icon": "typescript"
+      },
+      {
+        "name": "Python",
+        "icon": "python"
+      },
+      {
+        "name": "JavaScript (ES6+)",
+        "icon": "javascript"
+      },
+      {
+        "name": "Java",
+        "icon": "java"
+      },
+      {
+        "name": "SQL",
+        "icon": "azuresqldatabase"
+      },
+      {
+        "name": "Visual Basic .NET",
+        "icon": "visualbasic"
+      }
+    ]
+  },
+  {
+    "category": "Frontend & UI Design",
+    "description": "Interfaces, styling and prototyping",
+    "skills": [
+      {
+        "name": "HTML5",
+        "icon": "html5"
+      },
+      {
+        "name": "CSS3",
+        "icon": "css3"
+      },
+      {
+        "name": "Vite",
+        "icon": "vitejs"
+      },
+      {
+        "name": "Chart.js"
+      },
+      {
+        "name": "Figma",
+        "icon": "figma"
+      },
+      {
+        "name": "Responsive UI"
+      }
+    ]
+  },
+  {
+    "category": "Backend & Desktop",
+    "description": "Application logic and data handling",
+    "skills": [
+      {
+        "name": "Object-Oriented Programming"
+      },
+      {
+        "name": "REST APIs"
+      },
+      {
+        "name": "Windows Forms",
+        "icon": "windows8"
+      },
+      {
+        "name": "Data Analysis"
+      }
+    ]
+  },
+  {
+    "category": "DevOps & Workflow",
+    "description": "Version control, automation and OS",
+    "skills": [
+      {
+        "name": "Git",
+        "icon": "git"
+      },
+      {
+        "name": "GitHub",
+        "icon": "github"
+      },
+      {
+        "name": "GitHub Actions (CI/CD)",
+        "icon": "githubactions"
+      },
+      {
+        "name": "Linux",
+        "icon": "linux"
+      }
+    ]
+  }
+]
