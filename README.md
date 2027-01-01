@@ -1,24 +1,43 @@
 # KerbieDavid.dev
 
-## Run it
-    npm install
-    npm run dev                        # local development
-    npm run build && npm run preview   # test the production build
+**A personal portfolio and digital space documenting my journey as a developer.**
 
-## Edit your content (public/data/)
-- profile.json: name, intro, about, education. To show the Resume button, put resume.pdf in public/documents/ and set "resume": "documents/resume.pdf".
-- projects.json: [] shows "No projects yet". Copy an entry from projects.example.json. Put pictures in public/images/projects/<id>/ and list them in "images"; the first is the cover.
-- skills.json: add or remove entries. "icon" is optional and is a file name in public/icons/.
-- contact.json: replace the dummy email and links.
+KerbieDavid.dev is where I showcase the projects I've built, the technologies I'm exploring, and the things I'm learning along the way.
 
-JSON allows no comments or trailing commas. These files are public once deployed.
-A technology count appears beside a skill only when the names match exactly.
+It represents my ongoing journey in software development — from experimenting with ideas to building practical applications.
 
-## Logos and navigation
-Each menu item shows its own section. Contact logos appear for links labelled GitHub, LinkedIn or Facebook. The email on the Me page comes from contact.json.
+## About
 
-## Publish
-1. Create a GitHub repository and push this folder to the main branch.
-2. In Settings > Pages, set Source to "GitHub Actions".
-3. Check the Actions tab. The site address is shown when the deploy finishes.
-Later: edit, commit and push; the site redeploys itself.
+I'm a developer interested in software engineering, problem-solving, and exploring how technology can address real-world challenges.
+
+This portfolio brings together my work, technical interests, and development progress in one place.
+
+## Built With
+
+- **TypeScript** — Application development and type safety
+- **Vite** — Frontend tooling and build system
+- **CSS** — Interface design and responsive layouts
+- **JSON** — Structured portfolio content
+- **GitHub Actions** — Automated deployment
+
+## Featured Work
+
+A collection of projects that represent my learning, experimentation, and development experience.
+
+Explore the portfolio to see the projects, their technologies, and the ideas behind them.
+
+## Development
+
+This project is actively maintained and evolves alongside my development journey.
+
+The portfolio is built with a modular TypeScript architecture, with content separated from application logic through structured data files.
+
+## Deployment
+
+Hosted through GitHub Pages with automated deployment using GitHub Actions.
+
+---
+
+**KerbieDavid.dev**
+
+*Building, learning, and improving — one project at a time.*
